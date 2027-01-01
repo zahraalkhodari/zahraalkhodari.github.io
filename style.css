@@ -56,3 +56,4 @@ body:not(.nodots),body:not(.nodots) .bar{background:radial-gradient(circle,#a855
 .bar{height:75px;box-sizing:border-box;margin-bottom:-75px}.hero{padding-top:85px;min-height:min(895px,calc(100vh + 9px))}
 @media(max-width:860px){.bar{height:66px;margin-bottom:-66px}.hero{padding-top:100px}}
 body:not(.scr) .bar{background:none!important}
+.serv img[src*="j-"]{scale:1.16}
